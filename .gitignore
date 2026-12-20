@@ -1,0 +1,29 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset
+*.jsonl.gz
+dataset/*.jsonl
+dataset/raw/
+dataset/processed/
+
+# Database storage
+couchdb_data/
+firestore_data/
+
+# Temporary files
+*.log
+.vscode/
+.DS_Store
