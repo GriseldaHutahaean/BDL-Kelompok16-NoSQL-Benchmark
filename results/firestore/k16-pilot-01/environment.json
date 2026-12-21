@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:38:54.500358+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "python": "3.14.4",
+  "ram_total_mb": 16858.537984,
+  "logical_cpu": 12,
+  "physical_cpu": 10,
+  "docker": "29.10.1 / 29.10.1",
+  "compose": "Docker Compose version v5.8.1",
+  "container_image_memory_nano_cpus_status": "sha256:ddf9865dc8322104d50cf7b59988ca53c08c0953cee082d0536f35df51a90d38|4294967296|4000000000|running",
+  "database": {
+    "database": "firestore",
+    "mode": "emulator",
+    "project": "demo-bdl-k16",
+    "target": "reviews_bdl_k16_bench_pilot",
+    "sdk": "2.34.3",
+    "host": "127.0.0.1:18080",
+    "container": "bdl-k16-firestore-bench",
+    "index": "rating ASC, review_id ASC",
+    "server_version": "record Docker image ID"
+  }
+}

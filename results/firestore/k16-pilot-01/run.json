@@ -1,0 +1,20 @@
+{
+  "protocol": "k16-v1",
+  "database": "firestore",
+  "mode": "emulator",
+  "pilot": true,
+  "target": "reviews_bdl_k16_bench_pilot",
+  "plan_sha256": "d57cc81758e559273e560f431d3f756471f54ab1705edc05b363b27b35fa48dd",
+  "adapter": {
+    "database": "firestore",
+    "mode": "emulator",
+    "project": "demo-bdl-k16",
+    "target": "reviews_bdl_k16_bench_pilot",
+    "sdk": "2.34.3",
+    "host": "127.0.0.1:18080",
+    "container": "bdl-k16-firestore-bench",
+    "index": "rating ASC, review_id ASC",
+    "server_version": "record Docker image ID"
+  },
+  "run_id": "k16-pilot-01"
+}

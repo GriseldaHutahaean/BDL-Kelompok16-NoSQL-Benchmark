@@ -1,0 +1,13 @@
+{
+  "expected_documents": 2000,
+  "actual_unique_ids": 2000,
+  "mismatches": 0,
+  "missing": 0,
+  "extra": 0,
+  "duplicate_ids": 0,
+  "mismatch_examples": [],
+  "source_logical_sha256": "e655a7b828f310c21b176d9d721a0a2bb2cf00a645635930ae5b5d1d8f90a9d4",
+  "database_logical_sha256": "e655a7b828f310c21b176d9d721a0a2bb2cf00a645635930ae5b5d1d8f90a9d4",
+  "status": "PASS",
+  "utc": "2026-12-21T08:39:17.570552+00:00"
+}
