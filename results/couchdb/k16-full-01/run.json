@@ -1,0 +1,18 @@
+{
+  "protocol": "k16-v1",
+  "database": "couchdb",
+  "mode": "local",
+  "pilot": false,
+  "target": "reviews_bdl_k16_bench_full",
+  "plan_sha256": "155f254660cf716304733841e76025386ac65116ffb761f9b42f25683ed08a31",
+  "adapter": {
+    "database": "couchdb",
+    "mode": "local",
+    "target": "reviews_bdl_k16_bench_full",
+    "host": "http://127.0.0.1:15984",
+    "container": "bdl-k16-couch-bench",
+    "server_version": "3.5.3",
+    "index": "Mango rating ASC, review_id ASC; q=1,n=1"
+  },
+  "run_id": "k16-full-01"
+}

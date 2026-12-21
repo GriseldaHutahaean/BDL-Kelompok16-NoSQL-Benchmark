@@ -1,0 +1,2 @@
+FROM couchdb:3.5.3
+COPY --chown=couchdb:couchdb --chmod=0644 couchdb-single.ini /opt/couchdb/etc/local.d/10-benchmark.ini

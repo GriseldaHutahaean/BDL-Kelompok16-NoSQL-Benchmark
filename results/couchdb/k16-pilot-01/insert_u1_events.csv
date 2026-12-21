@@ -1,0 +1,5 @@
+request_no,logical_ops,acknowledged,failed,unknown,latency_ms,status,error_type
+1,500,500,0,0,302.1851999219507,OK,
+2,500,500,0,0,281.2711999285966,OK,
+3,500,500,0,0,257.5065999990329,OK,
+4,500,500,0,0,262.63430004473776,OK,

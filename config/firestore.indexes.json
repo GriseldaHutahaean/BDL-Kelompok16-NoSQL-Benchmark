@@ -1,0 +1,21 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "reviews_bdl_k16_bench_full",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {"fieldPath": "rating", "order": "ASCENDING"},
+        {"fieldPath": "review_id", "order": "ASCENDING"}
+      ]
+    },
+    {
+      "collectionGroup": "reviews_bdl_k16_bench_pilot",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {"fieldPath": "rating", "order": "ASCENDING"},
+        {"fieldPath": "review_id", "order": "ASCENDING"}
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

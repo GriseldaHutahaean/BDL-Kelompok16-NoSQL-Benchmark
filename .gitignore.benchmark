@@ -1,0 +1,14 @@
+# Tambahkan ke .gitignore yang sudah ada; jangan timpa.
+.env
+.env.*
+!.env.benchmark.example
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+credentials.json
+.venv/
+__pycache__/
+*.pyc
+dataset/raw/
+dataset/processed/
+*.jsonl.gz

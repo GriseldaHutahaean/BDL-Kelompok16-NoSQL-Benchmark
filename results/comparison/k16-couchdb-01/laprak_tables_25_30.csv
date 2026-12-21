@@ -1,0 +1,1 @@
+﻿table,scenario,metric_key,metric,unit,firestore_mean,firestore_sd,couchdb_mean,couchdb_sd,difference_pct_vs_couchdb,notes

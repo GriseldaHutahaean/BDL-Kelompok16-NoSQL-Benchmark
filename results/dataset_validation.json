@@ -1,0 +1,15 @@
+{
+  "total_records": 130000,
+  "unique_ids": 130000,
+  "duplicate_ids": 0,
+  "attribute_count": 10,
+  "schema_errors": 0,
+  "type_errors": 0,
+  "rating_5_records": 78137,
+  "query_selectivity_percent": 60.1054,
+  "max_record_bytes": 9233,
+  "dataset_size_bytes": 55922730,
+  "sha256": "dee9036f9480e23c38fc9d37c0e30317ee695be0d36449b2c8c317181e981cc3",
+  "checksum_match": true,
+  "validation_status": "PASS"
+}

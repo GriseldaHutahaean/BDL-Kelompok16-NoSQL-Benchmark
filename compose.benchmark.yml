@@ -1,0 +1,37 @@
+name: bdl-k16-benchmark
+
+services:
+  firestore:
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators
+    container_name: bdl-k16-firestore-bench
+    profiles: ["firestore"]
+    entrypoint: ["gcloud", "emulators", "firestore", "start"]
+    command: ["--host-port=0.0.0.0:8080", "--project=demo-bdl-k16", "--quiet"]
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xmx2g"
+    ports:
+      - "127.0.0.1:18080:8080"
+    cpus: 4.0
+    mem_limit: 4g
+    memswap_limit: 4g
+
+  couchdb:
+    image: bdl-k16-couchdb:3.5.3
+    build:
+      context: ./config
+      dockerfile: Dockerfile.couchdb
+    container_name: bdl-k16-couch-bench
+    profiles: ["couchdb"]
+    environment:
+      COUCHDB_USER: "${COUCHDB_USER:-admin}"
+      COUCHDB_PASSWORD: "${COUCHDB_PASSWORD}"
+    ports:
+      - "127.0.0.1:15984:5984"
+    volumes:
+      - bench_couch_data:/opt/couchdb/data
+    cpus: 4.0
+    mem_limit: 4g
+    memswap_limit: 4g
+
+volumes:
+  bench_couch_data:

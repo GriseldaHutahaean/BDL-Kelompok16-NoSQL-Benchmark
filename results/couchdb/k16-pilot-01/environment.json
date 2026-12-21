@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-21T00:37:33.523970+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python": "3.13.3",
+  "ram_total_mb": 16539.369472,
+  "logical_cpu": 16,
+  "physical_cpu": 8,
+  "docker": "29.10.1 / 29.10.1",
+  "compose": "Docker Compose version v5.8.1",
+  "container_image_memory_nano_cpus_status": "sha256:4d0363379b01e36f5e992f7ac1a37d5419b77a262d1915a7d02737c54955270c|4294967296|4000000000|running",
+  "database": {
+    "database": "couchdb",
+    "mode": "local",
+    "target": "reviews_bdl_k16_bench_pilot",
+    "host": "http://127.0.0.1:15984",
+    "container": "bdl-k16-couch-bench",
+    "server_version": "3.5.3",
+    "index": "Mango rating ASC, review_id ASC; q=1,n=1"
+  }
+}

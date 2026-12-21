@@ -1,0 +1,25 @@
+{
+  "dataset": "Amazon Reviews 2023 - All Beauty",
+  "raw_records": 701528,
+  "valid_records": 700808,
+  "invalid_records": 720,
+  "processed_records": 130000,
+  "attributes": [
+    "review_id",
+    "rating",
+    "title",
+    "text",
+    "asin",
+    "parent_asin",
+    "user_id",
+    "timestamp",
+    "helpful_vote",
+    "verified_purchase"
+  ],
+  "attribute_count": 10,
+  "seed": 42,
+  "raw_size_bytes": 94441517,
+  "processed_size_bytes": 55922730,
+  "raw_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "processed_sha256": "dee9036f9480e23c38fc9d37c0e30317ee695be0d36449b2c8c317181e981cc3"
+}

@@ -1,0 +1,5 @@
+﻿scenario,database,metric,cv_percent,mean,sd_sample,cause
+insert,couchdb,P99 latency,4.9972159910404645,220.72468801013508,11.030089405416645,"Isi berdasarkan log dan bukti aktual, bukan tebakan."
+read,couchdb,P99 latency,22.435563093884248,10.25542333566894,2.3008619730189337,"Isi berdasarkan log dan bukti aktual, bukan tebakan."
+filter,couchdb,P95 latency,2.398790175696208,158.1088799983263,3.7927002803031575,"Isi berdasarkan log dan bukti aktual, bukan tebakan."
+update,couchdb,P99 latency,7.623298793679492,37.41307434043847,2.8521104448730576,"Isi berdasarkan log dan bukti aktual, bukan tebakan."
